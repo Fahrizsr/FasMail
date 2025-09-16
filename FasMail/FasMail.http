@@ -1,0 +1,6 @@
+@FasMail_HostAddress = http://localhost:5149
+
+GET {{FasMail_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
